@@ -1,0 +1,84 @@
+AD 33 Earth - third-party notices
+
+Data. All layers were resampled and packed for this program; layers under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) are changed from the originals.
+
+Accumulated rainfall minus evaporation on the 1/30 deg flow grid
+  ETOPO public domain; CHELSA CC0
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+CHELSA v2.1 monthly climatologies 1981-2010 (Karger et al.), overview resampled to 0.5 deg
+  CC0-1.0
+  https://www.chelsa-climate.org/datasets/chelsa_climatologies
+
+Derived river traces from the hydrology grid
+  Natural Earth public domain; ETOPO public domain
+  https://www.naturalearthdata.com/
+
+ETOPO 2022 plus derived hydrology
+  ETOPO public domain; Natural Earth public domain
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+HYDE 3.3 population density, Pastclim Zenodo mirror of HYDE baseline
+  CC-BY-4.0 (HYDE 3.3 / Pastclim mirror)
+  https://doi.org/10.5281/zenodo.23208896
+
+Hydrology from ETOPO 1/30 deg, Natural Earth burn, AD 33 course corrections
+  ETOPO public domain; Natural Earth public domain
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+Mean of elev over each 0.5 deg cell
+  U.S. Government work, public domain
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+NOAA ETOPO 2022 60 arc-second surface elevation, block mean to 0.125 deg
+  U.S. Government work, public domain
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+NOAA ETOPO 2022 60 arc-second, block mean 0.125 deg, 1 m steps from -50 to 250 m
+  U.S. Government work, public domain
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+Natural Earth 10m rivers, lake centerlines and lakes, rasterized 0.125 deg
+  public domain
+  https://www.naturalearthdata.com/
+
+Natural Earth 10m, Douglas-Peucker simplified, lon/lat stored as int16 hundredths of a degree
+  public domain
+  https://www.naturalearthdata.com/
+
+RESOLVE Ecoregions 2017 (Dinerstein et al.), rasterized at cell centre, 0.25 deg
+  CC-BY-4.0
+  https://ecoregions.appspot.com/
+
+Same hydrology as riverDist
+  ETOPO public domain; Natural Earth public domain
+  https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+SoilGrids 2.0 (ISRIC), WCS mean resampled to 0.5 deg
+  CC-BY-4.0
+  https://soilgrids.org/
+
+
+three.js
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

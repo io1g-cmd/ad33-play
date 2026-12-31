@@ -1,0 +1,32 @@
+{
+  "v": "eus.contract/1",
+  "role": "helpers",
+  "major": 1,
+  "minor": 0,
+  "methods": [
+    "h32",
+    "h64",
+    "hash2i",
+    "hash01",
+    "hash01s",
+    "vnoise",
+    "fbm",
+    "canonicalJson",
+    "toInt",
+    "clampInt",
+    "iSqrt",
+    "iHypot",
+    "iDistM",
+    "importance",
+    "tickHz",
+    "targetTier",
+    "sseScale",
+    "relayPriority",
+    "distM"
+  ],
+  "events": [],
+  "view": {
+    "in": [],
+    "out": []
+  }
+}

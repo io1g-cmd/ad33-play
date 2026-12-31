@@ -1,0 +1,16 @@
+{
+ "w": 720,
+ "h": 360,
+ "deg": 0.5,
+ "hours": 360,
+ "perMt": 600,
+ "particles": 295200,
+ "groundMax": 4928535.5,
+ "waterMax": 967473.625,
+ "coveragePct": 20.1,
+ "model": "Lagrangian Gaussian-puff 3-mode ensemble + continuous rain washout + orographic blocking + D8 river routing",
+ "blasts": 25,
+ "lutMs": 115,
+ "runMs": 205730,
+ "generated": "2026-12-30T13:03:36.961Z"
+}

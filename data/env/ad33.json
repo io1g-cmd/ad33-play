@@ -1,0 +1,151 @@
+{
+  "epoch": "AD 33-04-03",
+  "note": "Modern hydrography is the default. These entries mark features that did not exist, or had a different shoreline or course, in AD 33. Coordinates are approximate. Do not treat polygons as survey-grade.",
+  "entries": [
+    {
+      "id": "lake_nasser",
+      "kind": "remove_reservoir",
+      "name": "Lake Nasser / Aswan High Dam",
+      "status": "known",
+      "bbox": [31.3, 21.7, 33.2, 24.1],
+      "action": "Treat as Nile valley and desert, not a lake.",
+      "source": "Aswan High Dam completed 1970; reservoir filled thereafter."
+    },
+    {
+      "id": "lake_volta",
+      "kind": "remove_reservoir",
+      "name": "Lake Volta",
+      "status": "known",
+      "bbox": [-1.6, 6.2, 0.6, 8.8],
+      "action": "Treat as Volta river valley, not a lake.",
+      "source": "Akosombo Dam completed 1965."
+    },
+    {
+      "id": "lake_kariba",
+      "kind": "remove_reservoir",
+      "name": "Lake Kariba",
+      "status": "known",
+      "bbox": [26.7, -18.1, 29.1, -16.5],
+      "action": "Treat as Zambezi gorge and valley, not a lake.",
+      "source": "Kariba Dam completed 1959."
+    },
+    {
+      "id": "three_gorges",
+      "kind": "remove_reservoir",
+      "name": "Three Gorges Reservoir",
+      "status": "known",
+      "bbox": [106.0, 29.3, 111.1, 31.3],
+      "action": "Treat as Yangtze river channel, not a reservoir.",
+      "source": "Three Gorges Dam impoundment from 2003."
+    },
+    {
+      "id": "suez_canal",
+      "kind": "remove_canal",
+      "name": "Suez Canal",
+      "status": "known",
+      "bbox": [32.2, 29.9, 32.6, 31.3],
+      "action": "No canal. Isthmus of Suez is land. Ancient Nile-Red Sea canals existed in earlier periods and were not a continuous modern canal in AD 33.",
+      "source": "Modern Suez Canal opened 1869. Earlier canal history is discontinuous; AD 33 navigable canal is not assumed."
+    },
+    {
+      "id": "panama_canal",
+      "kind": "remove_canal",
+      "name": "Panama Canal",
+      "status": "known",
+      "bbox": [-80.0, 8.9, -79.5, 9.4],
+      "action": "No canal; isthmus is land.",
+      "source": "Panama Canal opened 1914."
+    },
+    {
+      "id": "kiel_canal",
+      "kind": "remove_canal",
+      "name": "Kiel Canal",
+      "status": "known",
+      "bbox": [9.0, 53.85, 10.2, 54.4],
+      "action": "No canal.",
+      "source": "Kiel Canal opened 1895."
+    },
+    {
+      "id": "aral_sea",
+      "kind": "lake_level",
+      "name": "Aral Sea",
+      "status": "approximate",
+      "bbox": [58.1, 43.4, 61.9, 46.9],
+      "action": "Use a single connected lake near the pre-1960 shoreline, about 53 m above the 20th-century reduced level. Do not use the modern split basins.",
+      "naturalLevelNote": "Pre-desiccation shoreline is well mapped; AD 33 level is assumed similar, not measured.",
+      "source": "Modern shrinkage after 1960 irrigation diversions. Medieval and ancient levels fluctuated; AD 33 exact level is not known to metre precision."
+    },
+    {
+      "id": "dead_sea",
+      "kind": "lake_level",
+      "name": "Dead Sea",
+      "status": "approximate",
+      "bbox": [35.3, 31.0, 35.6, 31.8],
+      "action": "Lake surface near about -395 to -400 m, higher than the modern ~-430 m surface. Southern basin was already shallow or seasonally dry at times; do not invent a precise AD 33 shoreline.",
+      "source": "Modern level decline from 20th-century diversion. Holocene Dead Sea levels varied by tens of metres (Bookman/Enzel and related palaeolake studies). Roman-period level is only approximately known."
+    },
+    {
+      "id": "yellow_river_ad11",
+      "kind": "river_course",
+      "name": "Yellow River after the AD 11 breach",
+      "status": "approximate",
+      "bbox": [114.0, 34.5, 119.5, 38.5],
+      "action": "After the AD 11 breach the lower Yellow River ran north of the Shandong peninsula into the Bohai, not the later southern course that entered the Yellow Sea south of Shandong. Use a northern course from the Zhengzhou-Kaifeng reach toward the present Haihe/Bohai approaches. Exact channel position is not known to kilometre precision.",
+      "source": "Hanshu and later Chinese hydraulic histories: Wang Jing works after the AD 11 flood; the northern course persisted for centuries. Course sketched from historical summaries, not a surveyed palaeochannel."
+    },
+    {
+      "id": "bohai_shore",
+      "kind": "shoreline",
+      "name": "Bohai / North China Plain shoreline",
+      "status": "approximate",
+      "bbox": [117.0, 37.5, 119.5, 40.0],
+      "action": "The western Bohai shoreline lay inland of the modern coast because of later siltation, especially near the Yellow and Hai river mouths. Treat a belt of modern coastal plain as sea or tidal flat. Width of the belt is uncertain, on the order of tens of kilometres in places, not a surveyed AD 33 coastline.",
+      "source": "Historical geography of North China coastal progradation; Tan Qixiang atlas tradition. Precision is low."
+    },
+    {
+      "id": "yangtze_mouth",
+      "kind": "shoreline",
+      "name": "Yangtze mouth and Chongming",
+      "status": "approximate",
+      "bbox": [120.8, 31.0, 122.3, 32.2],
+      "action": "The Yangtze mouth was farther west than today. Chongming and much of the modern Yangtze delta fringe were not yet land, or were smaller bars. Shanghai urban area was closer to the estuary. Do not use the modern delta shoreline.",
+      "source": "Historical geography of Yangtze delta progradation. AD 33 shoreline is approximate."
+    },
+    {
+      "id": "pearl_estuary",
+      "kind": "shoreline",
+      "name": "Pearl River estuary",
+      "status": "approximate",
+      "bbox": [113.0, 22.2, 114.2, 23.2],
+      "action": "The Pearl River estuary was wider and the shoreline farther inland than the modern reclaimed delta. Guangzhou was nearer open water. Exact AD 33 shoreline is not reconstructed here.",
+      "source": "Historical geography of the Pearl delta. Approximate."
+    },
+    {
+      "id": "mesopotamia_gulf",
+      "kind": "shoreline",
+      "name": "Mesopotamia and Persian Gulf head",
+      "status": "approximate",
+      "bbox": [46.5, 29.5, 48.8, 31.5],
+      "action": "The head of the Persian Gulf lay farther inland than today. The Tigris and Euphrates mouths were separate or less merged than the modern Shatt al-Arab delta. A belt of modern lower Iraq marsh and coast was estuary or gulf. Shoreline position is uncertain by tens of kilometres.",
+      "source": "Holocene Gulf shoreline studies (e.g. Lambeck, Cooke) and classical geography. AD 33 position is approximate; later irrigation and siltation moved the coast seaward."
+    },
+    {
+      "id": "ijsselmeer",
+      "kind": "shoreline",
+      "name": "Zuiderzee / IJsselmeer and Dutch polders",
+      "status": "known",
+      "bbox": [4.8, 52.3, 5.9, 53.2],
+      "action": "No Afsluitdijk and no IJsselmeer. The Zuiderzee is open to the Wadden Sea. Flevoland and other modern polders are water or unreclaimed wetland, not farmland.",
+      "source": "Afsluitdijk 1932; Zuiderzee Works 20th century. Roman-period Rhine-Meuse-IJssel outlets differed in detail; the absence of modern enclosure is known."
+    },
+    {
+      "id": "zuiderzee_polders_west",
+      "kind": "shoreline",
+      "name": "Holland and Zeeland polders",
+      "status": "approximate",
+      "bbox": [3.3, 51.3, 4.8, 52.3],
+      "action": "Many modern polders were tidal flats, peat wetland or open water. The Roman limes followed a more inland Rhine course. Do not treat modern reclaimed land as dry land.",
+      "source": "Holocene coastal evolution of the Netherlands. Local AD 33 shorelines are approximate."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "v": "eus.contract/1",
+  "role": "earth-data",
+  "major": 1,
+  "minor": 0,
+  "methods": [
+    "loadEnv",
+    "envReady",
+    "sample",
+    "elevation",
+    "climate",
+    "passable",
+    "meanTemp",
+    "precipMmYr",
+    "isLand",
+    "biome"
+  ],
+  "events": [],
+  "view": {
+    "in": [],
+    "out": []
+  }
+}

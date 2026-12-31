@@ -1,0 +1,25 @@
+{
+  "v": "eus.contract/1",
+  "role": "ecology",
+  "major": 1,
+  "minor": 0,
+  "methods": [
+    "ready",
+    "at",
+    "flora",
+    "fauna",
+    "agri",
+    "floraAt",
+    "spawnFauna",
+    "agriPotential",
+    "speciesInRange",
+    "doseRate",
+    "mutationChance",
+    "waterSafety"
+  ],
+  "events": [],
+  "view": {
+    "in": [],
+    "out": []
+  }
+}

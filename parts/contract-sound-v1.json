@@ -1,0 +1,19 @@
+{
+  "v": "eus.contract/1",
+  "role": "sound",
+  "major": 1,
+  "minor": 0,
+  "methods": [
+    "footMaterial",
+    "footStrike",
+    "voiceGain",
+    "audioImportance",
+    "rankFootVoices",
+    "livingFootEvents"
+  ],
+  "events": [],
+  "view": {
+    "in": [],
+    "out": []
+  }
+}
