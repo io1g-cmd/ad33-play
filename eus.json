@@ -1,7 +1,7 @@
 {
   "v": "eus.github/1",
   "name": "AD 33 Earth",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "kind": "game",
   "description": "1:1 AD 33 Earth — deterministic climate, settlements, underground worlds & worldline sync.",
   "entry": "ad33.js",
@@ -92,15 +92,99 @@
     ".pkg/data/env/prec_12.bin.gz"
   ],
   "languages": {
+    "ar": ".lang/ar.json",
+    "de": ".lang/de.json",
     "en": ".lang/en.json",
+    "es": ".lang/es.json",
+    "fr": ".lang/fr.json",
+    "hi": ".lang/hi.json",
+    "id": ".lang/id.json",
+    "ja": ".lang/ja.json",
+    "ko": ".lang/ko.json",
+    "pt": ".lang/pt.json",
+    "ru": ".lang/ru.json",
+    "tr": ".lang/tr.json",
+    "vi": ".lang/vi.json",
     "zh-CN": ".lang/zh-CN.json",
     "zh-TW": ".lang/zh-TW.json"
   },
   "files": [
     {
+      "path": ".lang/ar.json",
+      "size": 9247,
+      "sha256": "dad274ac30bff16644ca02666ebda8bf6b53e570e5b15ee7033f62e3fdb2a485",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/de.json",
+      "size": 7075,
+      "sha256": "1056edbaab307a6419c86e97a7256d3b7a127032464de4752c9577415f511c61",
+      "mime": "application/json"
+    },
+    {
       "path": ".lang/en.json",
       "size": 7036,
       "sha256": "a58cb68ef79481c8d639ec3ff83b1690116fdeb893d6315fec9ba01c46379325",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/es.json",
+      "size": 7602,
+      "sha256": "9038cf8998ac7d91b7935cf98077f2911960571519838ab7db50144f7da784b5",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/fr.json",
+      "size": 7688,
+      "sha256": "25d99d062606bd5eb3fef15565efcc815bd81a9b048e85946ff0e70228047414",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/hi.json",
+      "size": 9605,
+      "sha256": "4dab9c04d11d4fd8a1af5fc3f088da4cb12139b3bcd647467691ffabf25b0168",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/id.json",
+      "size": 7138,
+      "sha256": "c7241591a8e804ef771b6c16805ba7ac109b0277e73f916ae4c02b0e7c2ec8cd",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/ja.json",
+      "size": 7094,
+      "sha256": "fdce322341bec06b5d40440d703ebd7324c4874460ab15059575c5dcbee5f33b",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/ko.json",
+      "size": 7082,
+      "sha256": "ec46e5d082e2c9f4f1b4f8be0bd32ee8da295e3f69bd973bef9c88f27434eaa3",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/pt.json",
+      "size": 7595,
+      "sha256": "b4355fd604bcd2f626df626d075c3360e65e5fd51e2e9fda5e576483b588f10a",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/ru.json",
+      "size": 9478,
+      "sha256": "c2009d8b88834b4af45e9c5e8fb6483629847f54da49ab69808a35b141e55fe1",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/tr.json",
+      "size": 7172,
+      "sha256": "bf759eaccab16deb0b338d9298849646fdc3b6507faf25bac23e582fcba8ad35",
+      "mime": "application/json"
+    },
+    {
+      "path": ".lang/vi.json",
+      "size": 7515,
+      "sha256": "e9347d8e77ae0776e16df6af632e9888ef06158de262949595806aad6e93e5b2",
       "mime": "application/json"
     },
     {
@@ -117,14 +201,14 @@
     },
     {
       "path": "NOTICES.txt",
-      "size": 3378,
-      "sha256": "6dc4cb1048352da7d6e4ad25357840519b60d3a7a82cced1892c5654baa6103c",
+      "size": 4486,
+      "sha256": "f8247333ce8a0fd085871414b3d6f341624415fa62df6fb2af714c328a4ecd5a",
       "mime": "text/plain"
     },
     {
       "path": "ad33.js",
-      "size": 1789256,
-      "sha256": "7d36efb364193efbac6af991a663692bc087fca047850f4be57458f149e92300",
+      "size": 1958476,
+      "sha256": "d4752ca5d5fad1e9a87a17f2add7aaeb15c59b91b1a107916e493d17937df4bf",
       "mime": "text/javascript"
     },
     {
@@ -2876,6 +2960,18 @@
       "mime": "image/svg+xml"
     },
     {
+      "path": "laws/core.js",
+      "size": 562,
+      "sha256": "b4f4e7b5e055f0684fe8035831d7bdbf124a3208015e1650223de081018d5e53",
+      "mime": "text/javascript"
+    },
+    {
+      "path": "parts/ad33-building.js",
+      "size": 155463,
+      "sha256": "387d75c9e942429fcbc9de08e31f9440a0778a0d5f10ac19caed18ff97e87ab3",
+      "mime": "text/javascript"
+    },
+    {
       "path": "parts/ad33-earth-data.js",
       "size": 119328,
       "sha256": "5b8d87e467740cf458b75dcbb17534c5a0f9df515d19f796652706c2ddfafe04",
@@ -2883,20 +2979,26 @@
     },
     {
       "path": "parts/ad33-earth-view.js",
-      "size": 887374,
-      "sha256": "1ae63362b08ad75e99bc620c9b700eaf507e9ee7bc942a2c748961ed373fafc6",
+      "size": 887381,
+      "sha256": "a74e739e335ddccd3ec040aa874e1c765f3fe7433f6b8a89c23e9d5653487255",
       "mime": "text/javascript"
     },
     {
       "path": "parts/ad33-ecology.js",
-      "size": 145043,
-      "sha256": "2830209fbce282998238987605280d3eb8b40105eff8480d3d280a55bd7377fc",
+      "size": 145271,
+      "sha256": "0982fe09ec567a3e0c132d5e1e181c7fa0a4fe8294edf24d97d5fc722f378f2d",
       "mime": "text/javascript"
     },
     {
       "path": "parts/ad33-helpers.js",
-      "size": 11433,
-      "sha256": "14926fb71659a4fbbcc100070fd879eadc54418235c19f3103879ebd03456753",
+      "size": 11661,
+      "sha256": "82d41a9d0637b43ea5ed2124fdfd37d797ac0f6b141bd4f7076b6e93550e4a27",
+      "mime": "text/javascript"
+    },
+    {
+      "path": "parts/ad33-law.js",
+      "size": 297605,
+      "sha256": "0f7d640504a08bcf95b4dbb41089abc2e9eda84a834a26a30e7b09e5a9ffe2d8",
       "mime": "text/javascript"
     },
     {
@@ -2907,9 +3009,15 @@
     },
     {
       "path": "parts/ad33-weather.js",
-      "size": 133918,
-      "sha256": "ee06ffd7073cc5c577e0db665b9391605ad22f599ee1d5b2a9e43a8a86bf3227",
+      "size": 134146,
+      "sha256": "6bf33ad0f9c3c2166f74a818ed0a14b289802bcf8a108b2c5927d296cba86dcb",
       "mime": "text/javascript"
+    },
+    {
+      "path": "parts/contract-building-v1.json",
+      "size": 359,
+      "sha256": "b7ada8dd51ed46f4a4a59f552f95e5defd607b0f50798e3fece34069ce1451e7",
+      "mime": "application/json"
     },
     {
       "path": "parts/contract-earth-data-v1.json",
@@ -2927,6 +3035,12 @@
       "path": "parts/contract-helpers-v1.json",
       "size": 437,
       "sha256": "adf4bf7f40ce05b42cb3835bb1e4a206123bb8c5a862a9e976ad69ece36aea0d",
+      "mime": "application/json"
+    },
+    {
+      "path": "parts/contract-law-v1.json",
+      "size": 478,
+      "sha256": "f5236e64933fb6020171424579da29bf7cdec6e770996c58ade86ef3670f06e7",
       "mime": "application/json"
     },
     {

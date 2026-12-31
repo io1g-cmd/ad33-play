@@ -1,0 +1,28 @@
+{
+  "v": "eus.contract/1",
+  "role": "law",
+  "major": 1,
+  "minor": 0,
+  "methods": [
+    "makeEvent",
+    "evId",
+    "merge",
+    "createLocalSigner",
+    "signEnvelope",
+    "verifyEnvelope",
+    "computeLawHash",
+    "normalizeLawDef",
+    "verifyLawEnactment",
+    "evaluateLawAuthority",
+    "easeLawParams",
+    "sha256HexAsync",
+    "compileLawAst",
+    "freezeBorderValue",
+    "verifyAndStageLawCode"
+  ],
+  "events": [],
+  "view": {
+    "in": [],
+    "out": []
+  }
+}

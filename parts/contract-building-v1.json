@@ -1,0 +1,21 @@
+{
+  "v": "eus.contract/1",
+  "role": "building",
+  "major": 1,
+  "minor": 0,
+  "methods": [
+    "generateBuilding",
+    "generateFortress",
+    "deriveStyle",
+    "deriveBuildingId",
+    "undergroundLawAt",
+    "undergroundDigEffortCost",
+    "architectOpToPlanetEdits",
+    "computeEditHash"
+  ],
+  "events": [],
+  "view": {
+    "in": [],
+    "out": []
+  }
+}
