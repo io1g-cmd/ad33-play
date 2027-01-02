@@ -1,7 +1,7 @@
 {
   "v": "eus.github/1",
   "name": "AD 33 Earth",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "kind": "game",
   "description": "1:1 AD 33 Earth — deterministic climate, settlements, underground worlds & worldline sync.",
   "entry": "ad33.js",
@@ -152,8 +152,8 @@
     },
     {
       "path": "ad33.js",
-      "size": 1035458,
-      "sha256": "dc57c2d5f2651ddcfed602a14415fc33a5150112401e27046be302e1cdd555d9",
+      "size": 1035456,
+      "sha256": "018b4d72cbf46201a0bf6782dc47c54bf2a2036d5cdc2d40dad1fe25189d3a7b",
       "mime": "text/javascript"
     },
     {
