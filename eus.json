@@ -1,95 +1,40 @@
 {
   "v": "eus.github/1",
   "name": "AD 33 Earth",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "kind": "game",
   "description": "1:1 AD 33 Earth — deterministic climate, settlements, underground worlds & worldline sync.",
   "entry": "ad33.js",
   "icon": "icon.svg",
-  "minAbi": 219,
+  "minAbi": 221,
   "permissions": [],
+  "requires": [
+    {
+      "role": "map",
+      "v": 1,
+      "minor": 1
+    }
+  ],
   "shelf": [
     "Worlds"
   ],
   "start": [
     "ad33.js",
     "icon.svg",
-    "data/env/manifest.json",
     "data/env/ad33.json",
     "data/env/biota.json",
     "data/env/detail/index.json",
-    "data/landmask.json",
-    "data/env/climElev.bin.gz",
-    "data/env/coast.bin.gz",
-    "data/env/rivers.bin.gz",
-    "data/env/lakes.bin.gz",
-    "data/env/ecoregion.bin.gz",
-    "data/env/popDens.bin.gz",
-    "data/env/biome.bin.gz",
-    "data/env/lake.bin.gz",
-    "data/env/realm.bin.gz",
-    "data/env/soilTex.bin.gz",
-    "data/env/soilFert.bin.gz",
-    "data/env/temp_01.bin.gz",
-    "data/env/prec_01.bin.gz",
-    "data/env/temp_04.bin.gz",
-    "data/env/prec_04.bin.gz",
-    "data/env/temp_07.bin.gz",
-    "data/env/prec_07.bin.gz",
-    "data/env/temp_10.bin.gz",
-    "data/env/prec_10.bin.gz",
     "data/env/detail/29_06.bin.gz"
   ],
   "need": [
-    ".pkg/data/env/manifest.json",
     ".pkg/data/env/ad33.json",
     ".pkg/data/env/biota.json",
     ".pkg/data/env/detail/index.json",
-    ".pkg/data/landmask.json",
-    ".pkg/data/env/climElev.bin.gz",
-    ".pkg/data/env/coast.bin.gz",
-    ".pkg/data/env/rivers.bin.gz",
-    ".pkg/data/env/lakes.bin.gz",
-    ".pkg/data/env/ecoregion.bin.gz",
-    ".pkg/data/env/popDens.bin.gz",
-    ".pkg/data/env/biome.bin.gz",
-    ".pkg/data/env/lake.bin.gz",
-    ".pkg/data/env/realm.bin.gz",
-    ".pkg/data/env/soilTex.bin.gz",
-    ".pkg/data/env/soilFert.bin.gz",
-    ".pkg/data/env/temp_01.bin.gz",
-    ".pkg/data/env/prec_01.bin.gz",
-    ".pkg/data/env/temp_04.bin.gz",
-    ".pkg/data/env/prec_04.bin.gz",
-    ".pkg/data/env/temp_07.bin.gz",
-    ".pkg/data/env/prec_07.bin.gz",
-    ".pkg/data/env/temp_10.bin.gz",
-    ".pkg/data/env/prec_10.bin.gz",
     ".pkg/data/env/detail/29_06.bin.gz",
-    ".pkg/data/env/elev.bin.gz",
-    ".pkg/data/env/relief.bin.gz",
-    ".pkg/data/env/riverDist.bin.gz",
-    ".pkg/data/env/riverClass.bin.gz",
     ".pkg/data/fallout.json",
     ".pkg/data/fallout.bin",
     ".pkg/data/watercontam.bin",
-    ".pkg/data/cities.json",
-    ".pkg/data/env/temp_02.bin.gz",
-    ".pkg/data/env/prec_02.bin.gz",
-    ".pkg/data/env/temp_03.bin.gz",
-    ".pkg/data/env/prec_03.bin.gz",
-    ".pkg/data/env/temp_05.bin.gz",
-    ".pkg/data/env/prec_05.bin.gz",
-    ".pkg/data/env/temp_06.bin.gz",
-    ".pkg/data/env/prec_06.bin.gz",
-    ".pkg/data/env/temp_08.bin.gz",
-    ".pkg/data/env/prec_08.bin.gz",
-    ".pkg/data/env/temp_09.bin.gz",
-    ".pkg/data/env/prec_09.bin.gz",
-    ".pkg/data/env/temp_11.bin.gz",
-    ".pkg/data/env/prec_11.bin.gz",
-    ".pkg/data/env/temp_12.bin.gz",
-    ".pkg/data/env/prec_12.bin.gz"
+    ".pkg/data/cities.json"
   ],
   "languages": {
     "ar": ".lang/ar.json",
@@ -207,8 +152,8 @@
     },
     {
       "path": "ad33.js",
-      "size": 1970755,
-      "sha256": "843b1b33d4e9a73dc180411ff9ebf73b958a673c38ef69e59cf21b9e0be2e6b1",
+      "size": 1035458,
+      "sha256": "dc57c2d5f2651ddcfed602a14415fc33a5150112401e27046be302e1cdd555d9",
       "mime": "text/javascript"
     },
     {
@@ -224,28 +169,10 @@
       "mime": "application/json"
     },
     {
-      "path": "data/env/biome.bin.gz",
-      "size": 29053,
-      "sha256": "e93a69a21e9f8f638c4a7718cfe13e38f2b33f83c3a8ee1cf24af08d3cb36107",
-      "mime": "application/octet-stream"
-    },
-    {
       "path": "data/env/biota.json",
       "size": 53636,
       "sha256": "e416a2841c74f09457006afe38f7cd327668a8717418752c96924e1a6c61e4c7",
       "mime": "application/json"
-    },
-    {
-      "path": "data/env/climElev.bin.gz",
-      "size": 438479,
-      "sha256": "569dd05d36c23e60f1c580c3453fb82eda3043c573eb3d548abf8cebbf825d8a",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/coast.bin.gz",
-      "size": 255707,
-      "sha256": "da5d55b9fa7341403508f67918f333edfd746c6e1fbcc8c6ce345b3786b443a1",
-      "mime": "application/octet-stream"
     },
     {
       "path": "data/env/detail/00_01.bin.gz",
@@ -2708,228 +2635,6 @@
       "mime": "application/json"
     },
     {
-      "path": "data/env/ecoregion.bin.gz",
-      "size": 54330,
-      "sha256": "336809b2d9cc7b0801dff0a7faf4fc04f531c9e3bbb0e4835055ccabc1575004",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/elev.bin.gz",
-      "size": 3511640,
-      "sha256": "9d09b3a30a8aaea766877c1b6d1993151ecdc1d3a22750626f910dc977f1546f",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/lake.bin.gz",
-      "size": 16562,
-      "sha256": "f2fe0fa7fd75a68b18511c1a73e4326a3d5d111901d78e0183c794028e4adf53",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/lakes.bin.gz",
-      "size": 84314,
-      "sha256": "738a67133e2f242bda9f273b5938bdff16f5846cae4a66c2ef538b4b4baf13cd",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/manifest.json",
-      "size": 142531,
-      "sha256": "906cc58f2d107eb34c3d8ec350fddb33acf00df4fcf62055a90a9b099d5b90f2",
-      "mime": "application/json"
-    },
-    {
-      "path": "data/env/popDens.bin.gz",
-      "size": 30788,
-      "sha256": "6cd2be2171f4ac9d0a4203e48d9ed923c0dd097c9e48a962ab54688a2b451111",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_01.bin.gz",
-      "size": 60973,
-      "sha256": "8ab329b9d5e7df468f315fe24c1607f58a88f8a87011a3d44fe4b7d8a5b53217",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_02.bin.gz",
-      "size": 58158,
-      "sha256": "34ccdd07638d21ac931b867034548d284dc85537b9bc62c3ca6ee18899705fa5",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_03.bin.gz",
-      "size": 60469,
-      "sha256": "44bd7181469028ac87ae47d3f37ad08e27658b346323fb135cfc300ca34bda7c",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_04.bin.gz",
-      "size": 60502,
-      "sha256": "8b2c67104b8de6b63100ac1e61c6ea1fd304ad4a94c7a259c76c32f418aca274",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_05.bin.gz",
-      "size": 62718,
-      "sha256": "605f3d58ae8227bdc0fd0f31f977a9fa4c6e4872f521a0be39f7c6dbdd8e1610",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_06.bin.gz",
-      "size": 64416,
-      "sha256": "391c442dd64beb1441d4b265a19b7595fa45d2adeee88df8d79b5efe9bcbd56c",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_07.bin.gz",
-      "size": 67505,
-      "sha256": "3f8cb0d4d8ec4452d5c19df502c582afa6695af94b4e851d10ad7732349bb90e",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_08.bin.gz",
-      "size": 66396,
-      "sha256": "fc270d66806a048091bec2ad6f44cab070a67b424a083d5f0221769d4c42face",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_09.bin.gz",
-      "size": 64210,
-      "sha256": "0ee3ee6d5c91bdd835da97dbb3e1239de55a6938f200d5f8fba1f0a56e83c005",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_10.bin.gz",
-      "size": 63475,
-      "sha256": "0c584d62ffd69e61647a48d8864561982e9f2edebd3c02314cc36538d9c15b42",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_11.bin.gz",
-      "size": 61204,
-      "sha256": "8cc3584dd78777a3fe6404c1ecb3a76b05dff2241233012516ce185c2c0fd175",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/prec_12.bin.gz",
-      "size": 61107,
-      "sha256": "e17e52cb4e8dcfdbcd041740f06b4bf17f54e01daae08a26b527b4a6db29ac1a",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/realm.bin.gz",
-      "size": 14562,
-      "sha256": "2bdd74c68b3e23cf5b4efccdcef8c9e88ba4c0580a388ae66968ab3cce28ee0c",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/relief.bin.gz",
-      "size": 734408,
-      "sha256": "e1e1eaf66ae9aaa0268d24f88e5b2934297d20b6a991641c456810b88628f51f",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/riverClass.bin.gz",
-      "size": 241091,
-      "sha256": "19ec176a10fac00e49a55f3be5d3a02b72237b5ab4c4bd6e0bbc174b3bb015d2",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/riverDist.bin.gz",
-      "size": 744031,
-      "sha256": "b5fdad787734cbac6d61306833c55cef276236ee0ceb77501aa458aa8c60cc42",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/rivers.bin.gz",
-      "size": 106633,
-      "sha256": "924fd4f4cc411ffccc211553575cc464cdec50be27484aa8aaaf8b548fa90b7e",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/soilFert.bin.gz",
-      "size": 11187,
-      "sha256": "78c8067c24215834a15fe2f31ffd22d6011017d5edad4037787caa357b5c8755",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/soilTex.bin.gz",
-      "size": 13805,
-      "sha256": "e4b0895d63d05c4ad71663c08dcab7da2d6b865e7647ed4b23bcd6a14897890f",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_01.bin.gz",
-      "size": 62938,
-      "sha256": "cd5d005a74cb529d1cd48b6f3d57b485f3aa506617d65a3b6722c977383c48b9",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_02.bin.gz",
-      "size": 62294,
-      "sha256": "e64a484a21faae77f3c17f4cd6563ff6e6e6dde4f26dcc2214225f7bbe38a7f2",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_03.bin.gz",
-      "size": 62311,
-      "sha256": "8cd07f24bedbb0c0f0f7784f02c6407e05d09b2004d1e7f32f95770e1b877319",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_04.bin.gz",
-      "size": 63095,
-      "sha256": "49ea041df2f578ae0be893d550cbec9361ecf5aaf826583dab6357319107ed0e",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_05.bin.gz",
-      "size": 63173,
-      "sha256": "0866f9334653a22acb7dbcc894b4e4c5e44a4f3e801b79ef552edfa4bd3b6c97",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_06.bin.gz",
-      "size": 63665,
-      "sha256": "5c53742211a1913f7aab115e9670c150b654e8c4a5ee3078ccfe2ab119ef5731",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_07.bin.gz",
-      "size": 63957,
-      "sha256": "c63646fb5c30dff20d9f004dfc3e72d61b608185f10a96cd36c98254c192a212",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_08.bin.gz",
-      "size": 62532,
-      "sha256": "868763ec0033b0d220e7797a3e62a2ee6b2c38fba0fa4c61f670c248522d0912",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_09.bin.gz",
-      "size": 61279,
-      "sha256": "1def796528d13103554a9e214e191f620a0c93c7c1a952fdc3f67485be4ef15f",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_10.bin.gz",
-      "size": 61356,
-      "sha256": "3902faf5c617ea101f0dcdccacf6473bc0c4020b786508db872b69638548d0ce",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_11.bin.gz",
-      "size": 61822,
-      "sha256": "363fe2982114c183913fe9359659d83b52c57d6c6b9ec8bd093b9916d6225bb1",
-      "mime": "application/octet-stream"
-    },
-    {
-      "path": "data/env/temp_12.bin.gz",
-      "size": 62192,
-      "sha256": "9583610efb92e4c476ae7343d673d30f4630f76b85c8cdf5de350ce01c5606a3",
-      "mime": "application/octet-stream"
-    },
-    {
       "path": "data/fallout.bin",
       "size": 518400,
       "sha256": "acf9127108067b64b3a339deb71a0948f19e15ef6771aae12b49d544c4b38722",
@@ -2939,12 +2644,6 @@
       "path": "data/fallout.json",
       "size": 372,
       "sha256": "738185a1ed5a6fe1e7659ea860934e5a7dd74def624ee1c9323b718bee5259a6",
-      "mime": "application/json"
-    },
-    {
-      "path": "data/landmask.json",
-      "size": 97386,
-      "sha256": "88548fd8c12fd6357a2c564b8689015e1cdfb72a204889bbe11bd4e9c6fbef52",
       "mime": "application/json"
     },
     {
@@ -2973,20 +2672,14 @@
     },
     {
       "path": "parts/ad33-earth-data.js",
-      "size": 119328,
-      "sha256": "5b8d87e467740cf458b75dcbb17534c5a0f9df515d19f796652706c2ddfafe04",
-      "mime": "text/javascript"
-    },
-    {
-      "path": "parts/ad33-earth-view.js",
-      "size": 887381,
-      "sha256": "a74e739e335ddccd3ec040aa874e1c765f3fe7433f6b8a89c23e9d5653487255",
+      "size": 128097,
+      "sha256": "445df5274cc637a44709661b6cee7ae26fed33b957340a690455d0138329acff",
       "mime": "text/javascript"
     },
     {
       "path": "parts/ad33-ecology.js",
-      "size": 145271,
-      "sha256": "0982fe09ec567a3e0c132d5e1e181c7fa0a4fe8294edf24d97d5fc722f378f2d",
+      "size": 154051,
+      "sha256": "684fdea7896202a9a88230993abf27a6b1948d21c00aa3a1ad499347be500922",
       "mime": "text/javascript"
     },
     {
@@ -3009,8 +2702,8 @@
     },
     {
       "path": "parts/ad33-weather.js",
-      "size": 134146,
-      "sha256": "6bf33ad0f9c3c2166f74a818ed0a14b289802bcf8a108b2c5927d296cba86dcb",
+      "size": 142915,
+      "sha256": "b3bcc4f51c3c8b09fe79234ec729ffeb5ac9b44d8818a42d5138da095e9f46bf",
       "mime": "text/javascript"
     },
     {
@@ -3041,12 +2734,6 @@
       "path": "parts/contract-law-v1.json",
       "size": 478,
       "sha256": "f5236e64933fb6020171424579da29bf7cdec6e770996c58ade86ef3670f06e7",
-      "mime": "application/json"
-    },
-    {
-      "path": "parts/contract-map-v1.json",
-      "size": 465,
-      "sha256": "5af92ca6f5ba07eae867994cb4476cf1398e059498fb4410c4f64783b38fb033",
       "mime": "application/json"
     },
     {
